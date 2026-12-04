@@ -1,9 +1,7 @@
 package dev.lpsmods.moregold.block;
 
-import net.minecraft.block.*;
-import net.minecraft.item.ItemStack;
-import net.minecraft.util.math.BlockPos;
-import net.minecraft.world.BlockView;
+
+import net.minecraft.world.level.block.CropBlock;
 
 public class GoldenFruitCropBlock extends CropBlock {
     public GoldenFruitCropBlock(Settings settings) {

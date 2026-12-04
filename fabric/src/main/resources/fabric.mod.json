@@ -16,21 +16,21 @@
     "environment": "*",
     "entrypoints": {
         "main": [
-            "dev.lpsmods.examplemod.ExampleMod"
+            "dev.lpsmods.moregold.MoreGold"
         ]
     },
-    "mixins": [
-        "${mod_id}.mixins.json",
-        "${mod_id}.fabric.mixins.json"
-    ],
+    "mixins": [],
     "depends": {
         "fabricloader": ">=${fabric_loader_version}",
         "fabric-api": "*",
         "minecraft": "${minecraft_version}",
-        "java": ">=${java_version}"
+        "java": ">=${java_version}",
+        "framework": ">=${framework_version}"
     },
-    "suggests": {
-        "another-mod": "*"
+    "custom": {
+        "framework": {
+            "containers": ["dev.lpsmods.jef.core"]
+        }
     }
 }
   

@@ -1,5 +1,7 @@
 package dev.lpsmods.moregold.core;
 
+import com.mrcrayfish.framework.api.registry.RegistryContainer;
+import com.mrcrayfish.framework.api.registry.RegistryEntry;
 import dev.lpsmods.moregold.Constants;
 import dev.lpsmods.moregold.block.GoldenFruitCropBlock;
 import dev.lpsmods.moregold.world.tree.GoldenFruitSaplingGenerator;
@@ -7,27 +9,31 @@ import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.level.block.Block;
+import net.minecraft.world.level.block.SoundType;
+import net.minecraft.world.level.block.state.BlockBehaviour;
+import net.minecraft.world.level.block.state.properties.NoteBlockInstrument;
 
+@RegistryContainer
 public class ModBlocks {
-    public static final Block GOLDEN_WOOD;
-    public static final Block STRIPPED_GOLDEN_WOOD;
-    public static final Block GOLDEN_LOG;
-    public static final Block STRIPPED_GOLDEN_LOG;
-    public static final Block GOLDEN_FRUIT_SAPLING;
-    public static final Block GOLDEN_FRUIT_CROP;
+    public static final RegistryEntry<Block> GOLDEN_WOOD;
+    public static final RegistryEntry<Block> STRIPPED_GOLDEN_WOOD;
+    public static final RegistryEntry<Block> GOLDEN_LOG;
+    public static final RegistryEntry<Block> STRIPPED_GOLDEN_LOG;
+    public static final RegistryEntry<Block> GOLDEN_FRUIT_SAPLING;
+    public static final RegistryEntry<Block> GOLDEN_FRUIT_CROP;
+    public static final RegistryEntry<Block> GOLDEN_FRUIT_SEEDS;
 
-    private static Block registerBlock(String name, Block block) {
-        return Registry.register(BuiltInRegistries.BLOCK, ResourceLocation.fromNamespaceAndPath(Constants.MOD_ID, name), block);
+    private static RegistryEntry<Block> createBlockItem(String name) {
+        return RegistryEntry.blockWithItem(ModUtils.id(name), () -> new Block(BlockBehaviour.Properties.of().instrument(NoteBlockInstrument.HAT).strength(0.3f).sound(SoundType.WOOD)));
     }
 
-    public static void init () {}
-
     static {
-        GOLDEN_WOOD = new PillarBlock(AbstractBlock.Settings.create().mapColor(MapColor.OAK_TAN).instrument(NoteBlockInstrument.BASS).strength(2.0F).sounds(BlockSoundGroup.WOOD).burnable());
-        STRIPPED_GOLDEN_WOOD = new PillarBlock(AbstractBlock.Settings.create().mapColor(MapColor.OAK_TAN).instrument(NoteBlockInstrument.BASS).strength(2.0F).sounds(BlockSoundGroup.WOOD).burnable());
-        GOLDEN_LOG = Blocks.createLogBlock(MapColor.OAK_TAN, MapColor.SPRUCE_BROWN);
-        STRIPPED_GOLDEN_LOG = Blocks.createLogBlock(MapColor.OAK_TAN, MapColor.OAK_TAN);
-        GOLDEN_FRUIT_SAPLING = new SaplingBlock(new GoldenFruitSaplingGenerator(), FabricBlockSettings.create().mapColor(MapColor.DARK_GREEN).noCollision().ticksRandomly().breakInstantly().sounds(BlockSoundGroup.GRASS).pistonBehavior(PistonBehavior.DESTROY).nonOpaque());
-        GOLDEN_FRUIT_CROP = new GoldenFruitCropBlock(FabricBlockSettings.create().mapColor(MapColor.DARK_GREEN).noCollision().ticksRandomly().breakInstantly().sounds(BlockSoundGroup.CROP).pistonBehavior(PistonBehavior.DESTROY).nonOpaque());
+        GOLDEN_WOOD = createBlockItem("golden_wood");
+        STRIPPED_GOLDEN_WOOD = createBlockItem("stripped_golden_wood");
+        GOLDEN_LOG = createBlockItem("golden_log");
+        STRIPPED_GOLDEN_LOG = createBlockItem("stripped_golden_log");
+        GOLDEN_FRUIT_SAPLING = createBlockItem("golden_fruit_sapling");
+        GOLDEN_FRUIT_CROP = createBlockItem("golden_fruit_crop");
+        GOLDEN_FRUIT_SEEDS = createBlockItem("golden_fruit_seeds");
     }
 }

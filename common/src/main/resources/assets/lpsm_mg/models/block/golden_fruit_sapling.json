@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cross",
+  "textures": {
+    "cross": "lpsm_mg:block/golden_fruit_sapling"
+  }
+}

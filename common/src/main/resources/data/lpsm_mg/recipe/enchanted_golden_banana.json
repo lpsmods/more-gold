@@ -1,0 +1,21 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "key": {
+        "#": {
+            "item": "minecraft:gold_block"
+        },
+        "P": {
+            "item": "lpsm_mg:golden_banana"
+        }
+    },
+    "pattern": [
+        "###",
+        "#P#",
+        "###"
+    ],
+    "result": {
+        "item": "lpsm_mg:enchanted_golden_banana"
+    },
+    "show_notification": true
+}

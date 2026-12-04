@@ -11,16 +11,8 @@ Ever thought that Minecraft needed more golden food? Then this is your mod! This
 
 | Key       | Value       |
 | --------- |-------------|
-| namespace | `moregold`  |
+| namespace | `lpsm_mg`   |
 | slug      | `more-gold` |
-
-## Loaders
-
-- Bedrock
-- Data Pack
-- Fabric
-- Forge
-- NeoForge
 
 ## LINKS
 

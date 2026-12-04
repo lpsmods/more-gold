@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "lpsm_mg:block/golden_log_top",
+    "side": "lpsm_mg:block/golden_log"
+  }
+}
