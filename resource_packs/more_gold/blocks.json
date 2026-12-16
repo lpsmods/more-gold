@@ -1,15 +1,15 @@
 {
   "format_version": "1.19.4",
-  "moregold:stripped_golden_log": {
+  "lpsm_mg:stripped_golden_log": {
     "sound": "wood"
   },
-  "moregold:golden_log": {
+  "lpsm_mg:golden_log": {
     "sound": "wood"
   },
-  "moregold:golden_fruit_crop": {
+  "lpsm_mg:golden_fruit_crop": {
     "sound": "stone"
   },
-  "moregold:golden_fruit_sapling_block": {
+  "lpsm_mg:golden_fruit_sapling_block": {
     "sound": "stone"
   }
 }

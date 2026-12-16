@@ -1,0 +1,84 @@
+{
+  "format_version": "1.19.40",
+  "minecraft:block": {
+    "description": {
+      "identifier": "lpsm_mg:stripped_golden_log",
+      "properties": {
+        "lpsm_mg:rotation": [0, 1, 2, 3, 4, 5, 6]
+      },
+      "menu_category": {
+        "category": "construction",
+        "group": "itemGroup.name.log"
+      }
+    },
+    "components": {
+      "minecraft:loot": "loot_tables/lpsm_mg/blocks/stripped_golden_log.json",
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 1.25
+      },
+      "minecraft:destructible_by_explosion": {
+        "explosion_resistance": 4.2
+      },
+      "minecraft:unit_cube": {},
+      "minecraft:on_player_placing": {
+        "event": "event:rotational"
+      },
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "lpsm_mg:stripped_golden_log"
+        },
+        "up": {
+          "texture": "lpsm_mg:stripped_golden_log_top"
+        },
+        "down": {
+          "texture": "lpsm_mg:stripped_golden_log_top"
+        }
+      }
+    },
+    "permutations": [
+      {
+        "condition": "query.block_property('lpsm_mg:rotation') == 0",
+        "components": {
+          "minecraft:rotation": [0, 0, 0]
+        }
+      },
+      {
+        "condition": "query.block_property('lpsm_mg:rotation') == 1",
+        "components": {
+          "minecraft:rotation": [0, 0, 0]
+        }
+      },
+      {
+        "condition": "query.block_property('lpsm_mg:rotation') == 2",
+        "components": {
+          "minecraft:rotation": [90, 0, 0]
+        }
+      },
+      {
+        "condition": "query.block_property('lpsm_mg:rotation') == 3",
+        "components": {
+          "minecraft:rotation": [90, 0, 0]
+        }
+      },
+      {
+        "condition": "query.block_property('lpsm_mg:rotation') == 4",
+        "components": {
+          "minecraft:rotation": [0, 0, 90]
+        }
+      },
+      {
+        "condition": "query.block_property('lpsm_mg:rotation') == 5",
+        "components": {
+          "minecraft:rotation": [0, 0, 90]
+        }
+      }
+    ],
+    "events": {
+      "event:rotational": {
+        "set_block_property": {
+          "lpsm_mg:rotation": "q.cardinal_block_face_placed_on"
+        }
+      }
+    }
+  }
+}

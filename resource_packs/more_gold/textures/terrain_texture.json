@@ -4,44 +4,44 @@
   "padding": 8,
   "num_mip_levels": 4,
   "texture_data": {
-    "moregold:stripped_golden_log": {
-      "textures": ["textures/moregold/blocks/stripped_golden_log"]
+    "lpsm_mg:stripped_golden_log": {
+      "textures": ["textures/lpsm_mg/blocks/stripped_golden_log"]
     },
-    "moregold:stripped_golden_log_top": {
-      "textures": ["textures/moregold/blocks/stripped_golden_log_top"]
+    "lpsm_mg:stripped_golden_log_top": {
+      "textures": ["textures/lpsm_mg/blocks/stripped_golden_log_top"]
     },
-    "moregold:golden_log": {
-      "textures": ["textures/moregold/blocks/golden_log"]
+    "lpsm_mg:golden_log": {
+      "textures": ["textures/lpsm_mg/blocks/golden_log"]
     },
-    "moregold:golden_log_top": {
-      "textures": ["textures/moregold/blocks/golden_log_top"]
+    "lpsm_mg:golden_log_top": {
+      "textures": ["textures/lpsm_mg/blocks/golden_log_top"]
     },
-    "moregold:golden_fruit_sapling": {
-      "textures": ["textures/moregold/blocks/golden_fruit_sapling"]
+    "lpsm_mg:golden_fruit_sapling": {
+      "textures": ["textures/lpsm_mg/blocks/golden_fruit_sapling"]
     },
-    "moregold:golden_fruit_stage0": {
-      "textures": ["textures/moregold/blocks/golden_fruit_stage0"]
+    "lpsm_mg:golden_fruit_stage0": {
+      "textures": ["textures/lpsm_mg/blocks/golden_fruit_stage0"]
     },
-    "moregold:golden_fruit_stage1": {
-      "textures": ["textures/moregold/blocks/golden_fruit_stage1"]
+    "lpsm_mg:golden_fruit_stage1": {
+      "textures": ["textures/lpsm_mg/blocks/golden_fruit_stage1"]
     },
-    "moregold:golden_fruit_stage2": {
-      "textures": ["textures/moregold/blocks/golden_fruit_stage2"]
+    "lpsm_mg:golden_fruit_stage2": {
+      "textures": ["textures/lpsm_mg/blocks/golden_fruit_stage2"]
     },
-    "moregold:golden_fruit_stage3": {
-      "textures": ["textures/moregold/blocks/golden_fruit_stage3"]
+    "lpsm_mg:golden_fruit_stage3": {
+      "textures": ["textures/lpsm_mg/blocks/golden_fruit_stage3"]
     },
-    "moregold:golden_fruit_stage4": {
-      "textures": ["textures/moregold/blocks/golden_fruit_stage4"]
+    "lpsm_mg:golden_fruit_stage4": {
+      "textures": ["textures/lpsm_mg/blocks/golden_fruit_stage4"]
     },
-    "moregold:golden_fruit_stage5": {
-      "textures": ["textures/moregold/blocks/golden_fruit_stage5"]
+    "lpsm_mg:golden_fruit_stage5": {
+      "textures": ["textures/lpsm_mg/blocks/golden_fruit_stage5"]
     },
-    "moregold:golden_fruit_stage6": {
-      "textures": ["textures/moregold/blocks/golden_fruit_stage6"]
+    "lpsm_mg:golden_fruit_stage6": {
+      "textures": ["textures/lpsm_mg/blocks/golden_fruit_stage6"]
     },
-    "moregold:golden_fruit_stage7": {
-      "textures": ["textures/moregold/blocks/golden_fruit_stage7"]
+    "lpsm_mg:golden_fruit_stage7": {
+      "textures": ["textures/lpsm_mg/blocks/golden_fruit_stage7"]
     }
   }
 }

@@ -1,0 +1,23 @@
+{
+  "format_version": "1.19.40",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "lpsm_mg:golden_fruit_seeds"
+    },
+    "tags": ["crafting_table"],
+    "pattern": ["###", "#P#", "###"],
+    "key": {
+      "#": {
+        "item": "minecraft:gold_ingot"
+      },
+      "P": {
+        "item": "minecraft:wheat_seeds"
+      }
+    },
+    "result": [
+      {
+        "item": "lpsm_mg:golden_fruit_seeds"
+      }
+    ]
+  }
+}

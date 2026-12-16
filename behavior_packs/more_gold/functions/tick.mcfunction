@@ -2,5 +2,5 @@
 #
 # Called By: tick.json
 
-clear @a moregold:golden_fruit_crop
-clear @a moregold:golden_fruit_sapling_block
+clear @a lpsm_mg:golden_fruit_crop
+clear @a lpsm_mg:golden_fruit_sapling_block
